@@ -11,8 +11,8 @@ from telegram.ext import (
 # ============================================================
 # ⚙️ CONFIG — এখানে তোমার TOKEN ও ADMIN ID বসাও
 # ============================================================
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"   # ← BotFather থেকে নতুন token বসাও
-ADMIN_ID  = 123456789                # ← তোমার Telegram numeric ID বসাও
+BOT_TOKEN = "8797834602:AAEmzPZSo1zxc6KT3U-9R3stqYDNP3LCA5k"   # ← BotFather থেকে নতুন token বসাও
+ADMIN_ID  = 8294795125                # ← তোমার Telegram numeric ID বসাও
 # ============================================================
 
 logging.basicConfig(
